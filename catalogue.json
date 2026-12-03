@@ -23761,6 +23761,89 @@
       "channelId": "UC9xiDRa1ELS18PSuYOdGWHA",
       "playlists": [
         {
+          "name": "Actu & Foi",
+          "count": 10,
+          "url": "https://www.youtube.com/playlist?list=PLUhHUGQ3gQng",
+          "image": "https://i.ytimg.com/vi/LuTXHg9GAA4/hqdefault.jpg",
+          "description": "",
+          "id": "PLUhHUGQ3gQng",
+          "category": "À la une",
+          "channelId": "UC9xiDRa1ELS18PSuYOdGWHA",
+          "publishedAt": "2026-12-03T16:00:01Z",
+          "videos": [
+            {
+              "id": "LuTXHg9GAA4",
+              "title": "Actu & Foi – Jeudi 3 décembre 2026",
+              "publishedAt": "2026-12-03T16:00:01Z",
+              "image": "https://i.ytimg.com/vi/LuTXHg9GAA4/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=LuTXHg9GAA4"
+            },
+            {
+              "id": "VVATd7cbtXo",
+              "title": "Actu & Foi – Jeudi 26 novembre 2026",
+              "publishedAt": "2026-11-26T16:00:34Z",
+              "image": "https://i.ytimg.com/vi/VVATd7cbtXo/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=VVATd7cbtXo"
+            },
+            {
+              "id": "3UxU-o00IFw",
+              "title": "Actu & Foi – Jeudi 19 novembre 2026",
+              "publishedAt": "2026-11-19T16:00:08Z",
+              "image": "https://i.ytimg.com/vi/3UxU-o00IFw/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=3UxU-o00IFw"
+            },
+            {
+              "id": "Ier0PHIOyv0",
+              "title": "Actu & Foi – Jeudi 12 novembre 2026",
+              "publishedAt": "2026-11-12T16:00:00Z",
+              "image": "https://i.ytimg.com/vi/Ier0PHIOyv0/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=Ier0PHIOyv0"
+            },
+            {
+              "id": "RybHiSK3RjA",
+              "title": "Actu & Foi – Jeudi 29 octobre 2026",
+              "publishedAt": "2026-10-29T16:00:22Z",
+              "image": "https://i.ytimg.com/vi/RybHiSK3RjA/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=RybHiSK3RjA"
+            },
+            {
+              "id": "UK5tXIOktHA",
+              "title": "Actu & Foi – Jeudi 22 octobre 2026",
+              "publishedAt": "2026-10-22T15:00:15Z",
+              "image": "https://i.ytimg.com/vi/UK5tXIOktHA/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=UK5tXIOktHA"
+            },
+            {
+              "id": "pBNGwjg_LiU",
+              "title": "Actu & Foi – Jeudi 01 octobre 2026",
+              "publishedAt": "2026-10-01T15:00:31Z",
+              "image": "https://i.ytimg.com/vi/pBNGwjg_LiU/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=pBNGwjg_LiU"
+            },
+            {
+              "id": "ikKDLe-VJRE",
+              "title": "Actu & Foi – Jeudi 24 septembre 2026",
+              "publishedAt": "2026-09-24T14:00:30Z",
+              "image": "https://i.ytimg.com/vi/ikKDLe-VJRE/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=ikKDLe-VJRE"
+            },
+            {
+              "id": "kKgXriNY424",
+              "title": "Actu & Foi – Jeudi 17 septembre 2026",
+              "publishedAt": "2026-09-17T06:00:33Z",
+              "image": "https://i.ytimg.com/vi/kKgXriNY424/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=kKgXriNY424"
+            },
+            {
+              "id": "eochgiFxO70",
+              "title": "Actu & Foi – Jeudi 10 septembre 2026",
+              "publishedAt": "2026-09-10T10:08:30Z",
+              "image": "https://i.ytimg.com/vi/eochgiFxO70/hqdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=eochgiFxO70"
+            }
+          ]
+        },
+        {
           "name": "2 minutes avec Dieu chaque  jour - vidéos",
           "count": 1013,
           "url": "https://www.youtube.com/playlist?list=PL-iLmTKerNraTdJ-BzRoHIX3Fc34K60jR",
@@ -33189,82 +33272,6 @@
               "publishedAt": "2023-09-15T18:00:11Z",
               "image": "https://i.ytimg.com/vi/lWrDb24g8FM/hqdefault.jpg",
               "url": "https://www.youtube.com/watch?v=lWrDb24g8FM"
-            }
-          ]
-        },
-        {
-          "name": "Actu & Foi",
-          "count": 9,
-          "url": "https://www.youtube.com/playlist?list=PLUhHUGQ3gQng",
-          "image": "https://i.ytimg.com/vi/VVATd7cbtXo/hqdefault.jpg",
-          "description": "",
-          "id": "PLUhHUGQ3gQng",
-          "category": "À la une",
-          "channelId": "UC9xiDRa1ELS18PSuYOdGWHA",
-          "publishedAt": "2026-11-26T16:00:34Z",
-          "videos": [
-            {
-              "id": "VVATd7cbtXo",
-              "title": "Actu & Foi – Jeudi 26 novembre 2026",
-              "publishedAt": "2026-11-26T16:00:34Z",
-              "image": "https://i.ytimg.com/vi/VVATd7cbtXo/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=VVATd7cbtXo"
-            },
-            {
-              "id": "3UxU-o00IFw",
-              "title": "Actu & Foi – Jeudi 19 novembre 2026",
-              "publishedAt": "2026-11-19T16:00:08Z",
-              "image": "https://i.ytimg.com/vi/3UxU-o00IFw/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=3UxU-o00IFw"
-            },
-            {
-              "id": "Ier0PHIOyv0",
-              "title": "Actu & Foi – Jeudi 12 novembre 2026",
-              "publishedAt": "2026-11-12T16:00:00Z",
-              "image": "https://i.ytimg.com/vi/Ier0PHIOyv0/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=Ier0PHIOyv0"
-            },
-            {
-              "id": "RybHiSK3RjA",
-              "title": "Actu & Foi – Jeudi 29 octobre 2026",
-              "publishedAt": "2026-10-29T16:00:22Z",
-              "image": "https://i.ytimg.com/vi/RybHiSK3RjA/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=RybHiSK3RjA"
-            },
-            {
-              "id": "UK5tXIOktHA",
-              "title": "Actu & Foi – Jeudi 22 octobre 2026",
-              "publishedAt": "2026-10-22T15:00:15Z",
-              "image": "https://i.ytimg.com/vi/UK5tXIOktHA/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=UK5tXIOktHA"
-            },
-            {
-              "id": "pBNGwjg_LiU",
-              "title": "Actu & Foi – Jeudi 01 octobre 2026",
-              "publishedAt": "2026-10-01T15:00:31Z",
-              "image": "https://i.ytimg.com/vi/pBNGwjg_LiU/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=pBNGwjg_LiU"
-            },
-            {
-              "id": "ikKDLe-VJRE",
-              "title": "Actu & Foi – Jeudi 24 septembre 2026",
-              "publishedAt": "2026-09-24T14:00:30Z",
-              "image": "https://i.ytimg.com/vi/ikKDLe-VJRE/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=ikKDLe-VJRE"
-            },
-            {
-              "id": "kKgXriNY424",
-              "title": "Actu & Foi – Jeudi 17 septembre 2026",
-              "publishedAt": "2026-09-17T06:00:33Z",
-              "image": "https://i.ytimg.com/vi/kKgXriNY424/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=kKgXriNY424"
-            },
-            {
-              "id": "eochgiFxO70",
-              "title": "Actu & Foi – Jeudi 10 septembre 2026",
-              "publishedAt": "2026-09-10T10:08:30Z",
-              "image": "https://i.ytimg.com/vi/eochgiFxO70/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=eochgiFxO70"
             }
           ]
         },
@@ -135156,7 +135163,7 @@
           "image": "https://i.ytimg.com/vi/a_LMC31pRug/hqdefault.jpg",
           "url": "https://www.youtube.com/playlist?list=PLZHW-1wIaPYlIl4kA65kSptyQxwdoX62c",
           "publishedAt": "2026-11-28T07:00:22Z",
-          "count": 207,
+          "count": 206,
           "videos": [
             {
               "id": "a_LMC31pRug",
@@ -135374,13 +135381,6 @@
               "publishedAt": "2026-01-24T07:00:44Z",
               "image": "https://i.ytimg.com/vi/ju5QOGchc3o/hqdefault.jpg",
               "url": "https://www.youtube.com/watch?v=ju5QOGchc3o"
-            },
-            {
-              "id": "5A4tL7mC6zg",
-              "title": "Dieu t'a équipé : pourquoi tu n'agis pas ? - Face à Face - Yannis Gautier",
-              "publishedAt": "2026-01-10T07:00:07Z",
-              "image": "https://i.ytimg.com/vi/5A4tL7mC6zg/hqdefault.jpg",
-              "url": "https://www.youtube.com/watch?v=5A4tL7mC6zg"
             },
             {
               "id": "h0mHOeARx-g",
@@ -175894,7 +175894,7 @@
             },
             {
               "id": "saEtadB43q8",
-              "title": "Le chemin la vérité et la vie - La pensée du jour - Mario Massicotte",
+              "title": "Vivre Noël sans pression - Teach! - Athoms Mbuma",
               "publishedAt": "2015-04-22T20:17:25Z",
               "image": "https://i.ytimg.com/vi/saEtadB43q8/hqdefault.jpg",
               "url": "https://www.youtube.com/watch?v=saEtadB43q8"
@@ -175943,7 +175943,7 @@
             },
             {
               "id": "czeXIdfm_z4",
-              "title": "Dieu a un plan pour ta vie - La pensée du jour - Ken Taylor",
+              "title": "Nouvelle année : que garder et que laisser derrière soi ? - Teach! - Athoms Mbuma",
               "publishedAt": "2015-04-16T19:57:54Z",
               "image": "https://i.ytimg.com/vi/czeXIdfm_z4/hqdefault.jpg",
               "url": "https://www.youtube.com/watch?v=czeXIdfm_z4"
@@ -179918,6 +179918,89 @@
     }
   ],
   "playlists": [
+    {
+      "name": "Actu & Foi",
+      "count": 10,
+      "url": "https://www.youtube.com/playlist?list=PLUhHUGQ3gQng",
+      "image": "https://i.ytimg.com/vi/LuTXHg9GAA4/hqdefault.jpg",
+      "description": "",
+      "id": "PLUhHUGQ3gQng",
+      "category": "À la une",
+      "channelId": "UC9xiDRa1ELS18PSuYOdGWHA",
+      "publishedAt": "2026-12-03T16:00:01Z",
+      "videos": [
+        {
+          "id": "LuTXHg9GAA4",
+          "title": "Actu & Foi – Jeudi 3 décembre 2026",
+          "publishedAt": "2026-12-03T16:00:01Z",
+          "image": "https://i.ytimg.com/vi/LuTXHg9GAA4/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=LuTXHg9GAA4"
+        },
+        {
+          "id": "VVATd7cbtXo",
+          "title": "Actu & Foi – Jeudi 26 novembre 2026",
+          "publishedAt": "2026-11-26T16:00:34Z",
+          "image": "https://i.ytimg.com/vi/VVATd7cbtXo/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=VVATd7cbtXo"
+        },
+        {
+          "id": "3UxU-o00IFw",
+          "title": "Actu & Foi – Jeudi 19 novembre 2026",
+          "publishedAt": "2026-11-19T16:00:08Z",
+          "image": "https://i.ytimg.com/vi/3UxU-o00IFw/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=3UxU-o00IFw"
+        },
+        {
+          "id": "Ier0PHIOyv0",
+          "title": "Actu & Foi – Jeudi 12 novembre 2026",
+          "publishedAt": "2026-11-12T16:00:00Z",
+          "image": "https://i.ytimg.com/vi/Ier0PHIOyv0/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Ier0PHIOyv0"
+        },
+        {
+          "id": "RybHiSK3RjA",
+          "title": "Actu & Foi – Jeudi 29 octobre 2026",
+          "publishedAt": "2026-10-29T16:00:22Z",
+          "image": "https://i.ytimg.com/vi/RybHiSK3RjA/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=RybHiSK3RjA"
+        },
+        {
+          "id": "UK5tXIOktHA",
+          "title": "Actu & Foi – Jeudi 22 octobre 2026",
+          "publishedAt": "2026-10-22T15:00:15Z",
+          "image": "https://i.ytimg.com/vi/UK5tXIOktHA/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=UK5tXIOktHA"
+        },
+        {
+          "id": "pBNGwjg_LiU",
+          "title": "Actu & Foi – Jeudi 01 octobre 2026",
+          "publishedAt": "2026-10-01T15:00:31Z",
+          "image": "https://i.ytimg.com/vi/pBNGwjg_LiU/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=pBNGwjg_LiU"
+        },
+        {
+          "id": "ikKDLe-VJRE",
+          "title": "Actu & Foi – Jeudi 24 septembre 2026",
+          "publishedAt": "2026-09-24T14:00:30Z",
+          "image": "https://i.ytimg.com/vi/ikKDLe-VJRE/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=ikKDLe-VJRE"
+        },
+        {
+          "id": "kKgXriNY424",
+          "title": "Actu & Foi – Jeudi 17 septembre 2026",
+          "publishedAt": "2026-09-17T06:00:33Z",
+          "image": "https://i.ytimg.com/vi/kKgXriNY424/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=kKgXriNY424"
+        },
+        {
+          "id": "eochgiFxO70",
+          "title": "Actu & Foi – Jeudi 10 septembre 2026",
+          "publishedAt": "2026-09-10T10:08:30Z",
+          "image": "https://i.ytimg.com/vi/eochgiFxO70/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=eochgiFxO70"
+        }
+      ]
+    },
     {
       "name": "2 minutes avec Dieu chaque  jour - vidéos",
       "count": 1013,
@@ -247653,7 +247736,7 @@
       "image": "https://i.ytimg.com/vi/a_LMC31pRug/hqdefault.jpg",
       "url": "https://www.youtube.com/playlist?list=PLZHW-1wIaPYlIl4kA65kSptyQxwdoX62c",
       "publishedAt": "2026-11-28T07:00:22Z",
-      "count": 207,
+      "count": 206,
       "videos": [
         {
           "id": "a_LMC31pRug",
@@ -247871,13 +247954,6 @@
           "publishedAt": "2026-01-24T07:00:44Z",
           "image": "https://i.ytimg.com/vi/ju5QOGchc3o/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=ju5QOGchc3o"
-        },
-        {
-          "id": "5A4tL7mC6zg",
-          "title": "Dieu t'a équipé : pourquoi tu n'agis pas ? - Face à Face - Yannis Gautier",
-          "publishedAt": "2026-01-10T07:00:07Z",
-          "image": "https://i.ytimg.com/vi/5A4tL7mC6zg/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=5A4tL7mC6zg"
         },
         {
           "id": "h0mHOeARx-g",
@@ -254989,82 +255065,6 @@
           "publishedAt": "2024-03-18T06:30:07Z",
           "image": "https://i.ytimg.com/vi/8mfjiz41I_4/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=8mfjiz41I_4"
-        }
-      ]
-    },
-    {
-      "name": "Actu & Foi",
-      "count": 9,
-      "url": "https://www.youtube.com/playlist?list=PLUhHUGQ3gQng",
-      "image": "https://i.ytimg.com/vi/VVATd7cbtXo/hqdefault.jpg",
-      "description": "",
-      "id": "PLUhHUGQ3gQng",
-      "category": "À la une",
-      "channelId": "UC9xiDRa1ELS18PSuYOdGWHA",
-      "publishedAt": "2026-11-26T16:00:34Z",
-      "videos": [
-        {
-          "id": "VVATd7cbtXo",
-          "title": "Actu & Foi – Jeudi 26 novembre 2026",
-          "publishedAt": "2026-11-26T16:00:34Z",
-          "image": "https://i.ytimg.com/vi/VVATd7cbtXo/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=VVATd7cbtXo"
-        },
-        {
-          "id": "3UxU-o00IFw",
-          "title": "Actu & Foi – Jeudi 19 novembre 2026",
-          "publishedAt": "2026-11-19T16:00:08Z",
-          "image": "https://i.ytimg.com/vi/3UxU-o00IFw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=3UxU-o00IFw"
-        },
-        {
-          "id": "Ier0PHIOyv0",
-          "title": "Actu & Foi – Jeudi 12 novembre 2026",
-          "publishedAt": "2026-11-12T16:00:00Z",
-          "image": "https://i.ytimg.com/vi/Ier0PHIOyv0/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Ier0PHIOyv0"
-        },
-        {
-          "id": "RybHiSK3RjA",
-          "title": "Actu & Foi – Jeudi 29 octobre 2026",
-          "publishedAt": "2026-10-29T16:00:22Z",
-          "image": "https://i.ytimg.com/vi/RybHiSK3RjA/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=RybHiSK3RjA"
-        },
-        {
-          "id": "UK5tXIOktHA",
-          "title": "Actu & Foi – Jeudi 22 octobre 2026",
-          "publishedAt": "2026-10-22T15:00:15Z",
-          "image": "https://i.ytimg.com/vi/UK5tXIOktHA/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=UK5tXIOktHA"
-        },
-        {
-          "id": "pBNGwjg_LiU",
-          "title": "Actu & Foi – Jeudi 01 octobre 2026",
-          "publishedAt": "2026-10-01T15:00:31Z",
-          "image": "https://i.ytimg.com/vi/pBNGwjg_LiU/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=pBNGwjg_LiU"
-        },
-        {
-          "id": "ikKDLe-VJRE",
-          "title": "Actu & Foi – Jeudi 24 septembre 2026",
-          "publishedAt": "2026-09-24T14:00:30Z",
-          "image": "https://i.ytimg.com/vi/ikKDLe-VJRE/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ikKDLe-VJRE"
-        },
-        {
-          "id": "kKgXriNY424",
-          "title": "Actu & Foi – Jeudi 17 septembre 2026",
-          "publishedAt": "2026-09-17T06:00:33Z",
-          "image": "https://i.ytimg.com/vi/kKgXriNY424/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=kKgXriNY424"
-        },
-        {
-          "id": "eochgiFxO70",
-          "title": "Actu & Foi – Jeudi 10 septembre 2026",
-          "publishedAt": "2026-09-10T10:08:30Z",
-          "image": "https://i.ytimg.com/vi/eochgiFxO70/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=eochgiFxO70"
         }
       ]
     },
@@ -357774,7 +357774,7 @@
         },
         {
           "id": "saEtadB43q8",
-          "title": "Le chemin la vérité et la vie - La pensée du jour - Mario Massicotte",
+          "title": "Vivre Noël sans pression - Teach! - Athoms Mbuma",
           "publishedAt": "2015-04-22T20:17:25Z",
           "image": "https://i.ytimg.com/vi/saEtadB43q8/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=saEtadB43q8"
@@ -357823,7 +357823,7 @@
         },
         {
           "id": "czeXIdfm_z4",
-          "title": "Dieu a un plan pour ta vie - La pensée du jour - Ken Taylor",
+          "title": "Nouvelle année : que garder et que laisser derrière soi ? - Teach! - Athoms Mbuma",
           "publishedAt": "2015-04-16T19:57:54Z",
           "image": "https://i.ytimg.com/vi/czeXIdfm_z4/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=czeXIdfm_z4"
