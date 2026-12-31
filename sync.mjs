@@ -167,7 +167,7 @@ for (const row of records) {
   if (!row.payload) continue;
 
   if (row.kind === 'channel') {
-    const channel = await resolveChannel(row.payload);
+    if (!/^UC[\w-]{22}$/.test(row.payload.channelId || '') && (typeof row.payload.url !== 'string' || !row.payload.url.trim())) { console.warn('Chaîne sans URL ni identifiant', row.payload.name || row.payload.id || 'inconnue'); continue; } const channel = await resolveChannel(row.payload);
 
     channels.set(channel.id, {
       ...row.payload,
